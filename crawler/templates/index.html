@@ -1,0 +1,22 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+    <meta charset="UTF-8">
+    <title>Cào dữ liệu</title>
+</head>
+<body>
+    <h2>Công cụ cào dữ liệu bảng</h2>
+    <form method="post">
+        <p>URL: <input type="text" name="url" style="width:300px" required></p>
+        <p>Tên file: <input type="text" name="filename" placeholder="gia_vang_hom_nay"></p>
+        <p>
+            Parser: 
+            <select name="parser">
+                <option value="lxml">lxml</option>
+                <option value="html.parser">html.parser</option>
+            </select>
+        </p>
+        <button type="submit">Tải về CSV</button>
+    </form>
+</body>
+</html>
